@@ -1,4 +1,4 @@
-#!/usr/bin/env -S PYTHONPATH=../../../tools/extract-utils python3
+#!/usr/bin/env -S PYTHONPATH=../../../tools/extract-utils:../../../hardware/oplus/extract-utils-ext python3
 #
 # SPDX-FileCopyrightText: The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
@@ -15,6 +15,9 @@ from extract_utils.fixups_lib import (
 from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
+)
+from extract_utils_oplus import (
+    add_generated_thermal_engine_config,
 )
 
 namespace_imports = [
@@ -115,6 +118,26 @@ module = ExtractUtilsModule(
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
     add_firmware_proprietary_file=True,
+)
+
+add_generated_thermal_engine_config(
+    module,
+    horae_target_config='system_ext/etc/horae/horae_SM7675.conf',
+)
+(
+    module.blob_fixups.setdefault('vendor/etc/thermal-engine.conf', blob_fixup())
+    .regex_replace(
+        'thresholds 35000 39000 41000 47000 51000',
+        'thresholds 41000 43000 45000 48000 51000',
+    )
+    .regex_replace(
+        'thresholds_clr 33000 37000 40000 45000 49000',
+        'thresholds_clr 39000 41000 43000 46000 49000',
+    )
+    .regex_replace(
+        r'action_info 1478400\+1920000\+1766400\+2147483647 1478400\+1920000\+1459200\+2147483647',
+        'action_info 1708800+2188800+2035200+2147483647 1478400+1920000+1766400+2147483647',
+    )
 )
 
 if __name__ == '__main__':
