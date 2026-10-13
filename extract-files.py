@@ -133,6 +133,9 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('(Mode\\[24\\]\\s*=\\s*0x8019;\\s*)0x0020;', '\\g<1>0x0035;'),
     'vendor/lib64/libui-stock.so': blob_fixup()
         .replace_needed('android.hardware.graphics.common-V4-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
+    'vendor/lib64/libcamera2ndk_vendor.so': blob_fixup()
+        .replace_needed('android.frameworks.cameraservice.device-V1-ndk.so', 'android.frameworks.cameraservice.device-V3-ndk.so')
+        .replace_needed('android.frameworks.cameraservice.service-V1-ndk.so', 'android.frameworks.cameraservice.service-V3-ndk.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
