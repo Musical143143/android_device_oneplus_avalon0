@@ -597,83 +597,92 @@
     </displayBrightnessChangeThresholds>
     <ambientBrightnessChangeThresholds>
         <brighteningThresholds>
-            <minimum>0</minimum>
+            <minimum>1.5</minimum>
             <brightnessThresholdPoints>
                 <brightnessThresholdPoint>
                     <threshold>0</threshold>
-                    <percentage>31.4</percentage>
+                    <percentage>50</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>2</threshold>
-                    <percentage>27.8</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>4</threshold>
-                    <percentage>25.9</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>6</threshold>
-                    <percentage>25</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>8</threshold>
-                    <percentage>24.4</percentage>
+                    <percentage>45</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>10</threshold>
-                    <percentage>19.3</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>15</threshold>
-                    <percentage>17.8</percentage>
+                    <percentage>45</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>20</threshold>
-                    <percentage>12.5</percentage>
+                    <percentage>40</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>50</threshold>
+                    <percentage>38</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>100</threshold>
+                    <percentage>35</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>250</threshold>
+                    <percentage>28</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>500</threshold>
+                    <percentage>25</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>1000</threshold>
+                    <percentage>20</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>5000</threshold>
-                    <percentage>20</percentage>
+                    <percentage>18</percentage>
                 </brightnessThresholdPoint>
             </brightnessThresholdPoints>
         </brighteningThresholds>
         <darkeningThresholds>
+            <minimum>0.5</minimum>
             <brightnessThresholdPoints>
                 <brightnessThresholdPoint>
                     <threshold>0</threshold>
-                    <percentage>28.5</percentage>
+                    <percentage>45</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>2</threshold>
-                    <percentage>27.8</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>4</threshold>
-                    <percentage>25.9</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>6</threshold>
-                    <percentage>25</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>8</threshold>
-                    <percentage>24.4</percentage>
+                    <percentage>40</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>10</threshold>
-                    <percentage>19.3</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>15</threshold>
-                    <percentage>17.8</percentage>
+                    <percentage>35</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>20</threshold>
-                    <percentage>12.5</percentage>
+                    <percentage>35</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>50</threshold>
+                    <percentage>32</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>100</threshold>
+                    <percentage>30</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>250</threshold>
+                    <percentage>25</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>500</threshold>
+                    <percentage>22</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>1000</threshold>
+                    <percentage>18</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>5000</threshold>
-                    <percentage>20</percentage>
+                    <percentage>18</percentage>
                 </brightnessThresholdPoint>
             </brightnessThresholdPoints>
         </darkeningThresholds>
@@ -700,83 +709,92 @@
     </displayBrightnessChangeThresholdsIdle>
     <ambientBrightnessChangeThresholdsIdle>
         <brighteningThresholds>
-            <minimum>7.01</minimum>
+            <minimum>2.5</minimum>
             <brightnessThresholdPoints>
                 <brightnessThresholdPoint>
                     <threshold>0</threshold>
-                    <percentage>31.4</percentage>
+                    <percentage>50</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>2</threshold>
-                    <percentage>27.8</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>4</threshold>
-                    <percentage>25.9</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>6</threshold>
-                    <percentage>25</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>8</threshold>
-                    <percentage>24.4</percentage>
+                    <percentage>45</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>10</threshold>
-                    <percentage>19.3</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>15</threshold>
-                    <percentage>17.8</percentage>
+                    <percentage>45</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>20</threshold>
-                    <percentage>12.5</percentage>
+                    <percentage>40</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>50</threshold>
+                    <percentage>38</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>100</threshold>
+                    <percentage>35</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>250</threshold>
+                    <percentage>28</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>500</threshold>
+                    <percentage>25</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>1000</threshold>
+                    <percentage>20</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>5000</threshold>
-                    <percentage>20</percentage>
+                    <percentage>18</percentage>
                 </brightnessThresholdPoint>
             </brightnessThresholdPoints>
         </brighteningThresholds>
         <darkeningThresholds>
+            <minimum>1.0</minimum>
             <brightnessThresholdPoints>
                 <brightnessThresholdPoint>
                     <threshold>0</threshold>
-                    <percentage>28.5</percentage>
+                    <percentage>45</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>2</threshold>
-                    <percentage>27.8</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>4</threshold>
-                    <percentage>25.9</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>6</threshold>
-                    <percentage>25</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>8</threshold>
-                    <percentage>24.4</percentage>
+                    <percentage>40</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>10</threshold>
-                    <percentage>19.3</percentage>
-                </brightnessThresholdPoint>
-                <brightnessThresholdPoint>
-                    <threshold>15</threshold>
-                    <percentage>17.8</percentage>
+                    <percentage>35</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>20</threshold>
-                    <percentage>12.5</percentage>
+                    <percentage>35</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>50</threshold>
+                    <percentage>32</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>100</threshold>
+                    <percentage>30</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>250</threshold>
+                    <percentage>25</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>500</threshold>
+                    <percentage>22</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>1000</threshold>
+                    <percentage>18</percentage>
                 </brightnessThresholdPoint>
                 <brightnessThresholdPoint>
                     <threshold>5000</threshold>
-                    <percentage>20</percentage>
+                    <percentage>18</percentage>
                 </brightnessThresholdPoint>
             </brightnessThresholdPoints>
         </darkeningThresholds>
