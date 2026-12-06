@@ -339,11 +339,39 @@
         <sdrHdrRatioMap>
             <point>
                 <sdrNits>2.000</sdrNits>
-                <hdrRatio>8.000</hdrRatio>
+                <hdrRatio>2.000</hdrRatio>
             </point>
             <point>
-                <sdrNits>500.000</sdrNits>
-                <hdrRatio>1.565</hdrRatio>
+                <sdrNits>30.000</sdrNits>
+                <hdrRatio>2.000</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>60.000</sdrNits>
+                <hdrRatio>2.300</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>90.000</sdrNits>
+                <hdrRatio>2.450</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>150.000</sdrNits>
+                <hdrRatio>2.650</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>250.000</sdrNits>
+                <hdrRatio>1.900</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>380.000</sdrNits>
+                <hdrRatio>1.380</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>480.000</sdrNits>
+                <hdrRatio>1.120</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>540.000</sdrNits>
+                <hdrRatio>1.000</hdrRatio>
             </point>
             <point>
                 <sdrNits>782.4283</sdrNits>
@@ -351,6 +379,79 @@
             </point>
         </sdrHdrRatioMap>
     </highBrightnessMode>
+    <hdrBrightnessConfig>
+        <brightnessMap>
+            <point>
+                <first>10</first>
+                <second>0.65</second>
+            </point>
+            <point>
+                <first>100</first>
+                <second>0.80</second>
+            </point>
+            <point>
+                <first>1000</first>
+                <second>0.85</second>
+            </point>
+            <point>
+                <first>10000</first>
+                <second>0.90</second>
+            </point>
+            <point>
+                <first>100000</first>
+                <second>1.00</second>
+            </point>
+        </brightnessMap>
+        <brightnessIncreaseDebounceMillis>100</brightnessIncreaseDebounceMillis>
+        <brightnessDecreaseDebounceMillis>180</brightnessDecreaseDebounceMillis>
+        <screenBrightnessRampIncrease>0.12</screenBrightnessRampIncrease>
+        <screenBrightnessRampDecrease>0.09</screenBrightnessRampDecrease>
+        <minimumHdrPercentOfScreenForNbm>0.1</minimumHdrPercentOfScreenForNbm>
+        <minimumHdrPercentOfScreenForHbm>0.1</minimumHdrPercentOfScreenForHbm>
+        <allowInLowPowerMode>false</allowInLowPowerMode>
+        <sdrHdrRatioMap>
+            <point>
+                <first>2.000</first>
+                <second>2.000</second>
+            </point>
+            <point>
+                <first>30.000</first>
+                <second>2.000</second>
+            </point>
+            <point>
+                <first>60.000</first>
+                <second>2.300</second>
+            </point>
+            <point>
+                <first>90.000</first>
+                <second>2.450</second>
+            </point>
+            <point>
+                <first>150.000</first>
+                <second>2.650</second>
+            </point>
+            <point>
+                <first>250.000</first>
+                <second>1.900</second>
+            </point>
+            <point>
+                <first>380.000</first>
+                <second>1.380</second>
+            </point>
+            <point>
+                <first>480.000</first>
+                <second>1.120</second>
+            </point>
+            <point>
+                <first>540.000</first>
+                <second>1.000</second>
+            </point>
+            <point>
+                <first>782.4283</first>
+                <second>1.000</second>
+            </point>
+        </sdrHdrRatioMap>
+    </hdrBrightnessConfig>
     <autoBrightness enabled="true">
         <brighteningLightDebounceMillis>800</brighteningLightDebounceMillis>
         <darkeningLightDebounceMillis>1200</darkeningLightDebounceMillis>
