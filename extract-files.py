@@ -38,6 +38,8 @@ lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
     (
         'odm/lib64/android.hardware.vibrator-V2-ndk.so',
+        'odm/lib64/libaacvibrator.so',
+        'odm/lib64/liboplusvibratoreffect.so',
         'odm/lib64/vendor.aac.hardware.richtap.vibrator-V2-ndk.so',
     ): lib_fixup_odm_suffix,
     (

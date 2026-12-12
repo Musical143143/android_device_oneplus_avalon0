@@ -1911,8 +1911,8 @@ odm/etc/vintf/manifest/vibrator-default.xml
 odm/etc/aac_richtap.config
 odm/etc/lra_model_0.conf
 odm/lib64/android.hardware.vibrator-V2-ndk.so;MODULE_SUFFIX=_odm
-odm/lib64/libaacvibrator.so
-odm/lib64/liboplusvibratoreffect.so
+odm/lib64/libaacvibrator.so;MODULE_SUFFIX=_odm
+odm/lib64/liboplusvibratoreffect.so;MODULE_SUFFIX=_odm
 odm/lib64/libsivibrator.so
 odm/lib64/libtfavib.so
 odm/lib64/vendor.aac.hardware.richtap.vibrator-V2-ndk.so;MODULE_SUFFIX=_odm
