@@ -1,2 +1,18 @@
 # Allow system_app (PowerOffAlarm) to call QTI alarm HAL AIDL service
 hal_client_domain(system_app, vendor_hal_alarm_qti)
+
+# DeviceSettings: bypass charging (usb supply sysfs)
+allow system_app vendor_sysfs_usb_supply:file w_file_perms;
+allow system_app vendor_sysfs_usb_supply:dir search;
+allow system_app vendor_sysfs_usb_supply:file write;
+allow system_app vendor_sysfs_usb_supply:file getattr;
+allow system_app vendor_sysfs_usb_supply:file read;
+
+# DeviceSettings: game bar CPU, GPU and memory stats
+allow system_app { proc_stat vendor_sysfs_kgsl vendor_sysfs_kgsl_gpuclk }:file r_file_perms;
+
+# DeviceSettings: panel mode nodes under /sys/kernel/oplus_display
+rw_dir_file(system_app, vendor_sysfs_graphics);
+
+# DeviceSettings: HBM mode (/sys/class/backlight/panel0-backlight/hbm_mode) is covered above
+# only if its label is vendor_sysfs_graphics. Confirm with `ls -Z` on device; if not, add a rule for the real label.
